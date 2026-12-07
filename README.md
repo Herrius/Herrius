@@ -1,45 +1,47 @@
-## Hi 👋, I'm Enrique Ubaldo
+# Enrique Ubaldo ()
 
-I build software so that Peru tells its story to a new generation —
-and eventually to the world.
+**Offensive Security Consultant** focused on Web & API penetration testing, Cloud security (AWS/Azure), DevSecOps, and AI/LLM adversarial testing. Based in Peru (), open to remote international engagements and security consulting.
 
-I work across the format each story needs: scrollytelling, interactive
-catalogs, immersive web pieces. Web first today, open to games,
-installations and other media as projects demand it.
+All lab experiments and writeups run strictly in isolated local environments or authorized scopes.
 
 ---
 
-### 🌎 Active work
+### Latest Research ()
 
-**[Historia Corrupta](https://peru-corrupto-historia.pages.dev/)** — 493 years
-of corruption in Peru, told as a web experience. Based on Quiroz (2013),
-20 cases, custom lightbox, image curation from Wikimedia. Published May 2026.
-
-### 🔭 In progress
-
-Second piece — to be announced. Series of projects on Peruvian culture
-and history, designed for young Peruvian audiences and translatable
-for international reach.
+- **[Why Your SaaS App Still Fails at IDOR and BOLA (and How to Audit It Properly)](https://herrius.github.io/experiments/idor-bola-saas-startups/)** ([ES](https://herrius.github.io/es/experiments/idor-bola-saas-startups/))
+  Practical breakdown across three SaaS architectures (Fintech, HealthTech, and AI): sequential IDs, sibling endpoints, Base64 obfuscation, cross-tenant  mutations, manual AZN testing, and PostgreSQL RLS defense.
+- **[Docker Is Not a Sandbox for Pentesting Agents (and VMs Are Not Just for Learning)](https://herrius.github.io/experiments/pentest-workstation-kvm-docker-agents/)** ([ES](https://herrius.github.io/es/experiments/pentest-workstation-kvm-docker-agents/))
+  Three-layer Linux KVM/QEMU + disposable Kali container workstation architecture and execution contract for human operators and autonomous AI agents.
 
 ---
 
-### 🧰 Stack
+### Core Focus
 
-Plain HTML / CSS / JS for editorial pieces. Cloudflare Pages for hosting.
-Python for analysis and data work. Comfortable picking up whatever a
-project needs.
-
-### 🧱 Background
-
-Software developer with a trajectory in offensive security
-(pentesting, red team, Active Directory). That technical foundation
-sustains the current work: cultural software built with the rigor of
-serious engineering, not as a side hobby.
+- **Web & API Security:** manual authorization testing (IDOR/BOLA, BFLA, multi-tenant isolation), authentication & session security, OWASP WSTG / API Top 10.
+- **Cloud & DevSecOps:** AWS/Azure security reviews (IAM, attack paths), CI/CD security gates (Gitleaks, Semgrep, Trivy, OWASP ZAP, Veracode).
+- **AI / LLM Security:** multi-turn prompt injection, adversarial evaluation workflows (PyRIT, garak), and agent isolation boundaries.
+- **Network & Active Directory:** internal assessments, lateral movement paths, and reproducible lab design.
 
 ---
 
-### 🔗 Links
+### Selected Repositories
 
-- Web: [enriqueubaldo.pe](https://enriqueubaldo.pe) *(soon)*
-- LinkedIn: [in/herrius](https://www.linkedin.com/in/herrius/)
-- Email: enriqueubaldo97@gmail.com
+- [](https://github.com/Herrius/Herrius.github.io) — Bilingual applied offensive security research blog (Astro Starlight, EN/ES).
+- [](https://github.com/Herrius/devsecops-cicd-demo) — CI/CD security pipeline demonstration.
+- [](https://github.com/Herrius/lab-ad-corp) — Active Directory pentesting lab (DC + WS01, scoped Kerberoasting path with hardened controls).
+- [](https://github.com/Herrius/blackbox-web-audit) — Black-box web application audit methodology and checklists.
+- [](https://github.com/Herrius/active-directory-skill) · [](https://github.com/Herrius/offsec-claude-skill) — Structured offensive security workflows and checklists.
+
+---
+
+### Certifications
+
+ ·  ·  ·  ·  ·  ·  · 
+
+---
+
+### Links
+
+- **Research Blog:** [herrius.github.io](https://herrius.github.io/) ([Español](https://herrius.github.io/es/))
+- **LinkedIn:** [linkedin.com/in/herrius](https://www.linkedin.com/in/herrius/)
+- **Email:** enriqueubaldo97@gmail.com
